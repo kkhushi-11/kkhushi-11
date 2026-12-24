@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Khushi Chaudhary</h1>
-<h3 align="center">🚀 B.Tech CSD 2nd Year | Learning Web Development</h3>
+<h3 align="center">🚀 B.Tech CSD 3rd Year | Learning Web Development</h3>
 
 ---
 
